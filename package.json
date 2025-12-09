@@ -1,0 +1,41 @@
+{
+  "name": "trialchain-ai",
+  "version": "1.0.0",
+  "description": "Decentralized Clinical Trial Intelligence Platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx src/core/test-cdc.ts",
+    "start": "tsx src/core/test-cdc.ts",
+    "test:cdc": "tsx src/core/test-cdc.ts",
+    "demo:enhanced": "tsx src/scripts/demo-enhanced.ts",
+    "demo:all": "tsx src/scripts/demo-all-agents.ts",
+    "guardian": "tsx src/scripts/test-data-only.ts",
+    "analyst": "tsx src/scripts/test-simple-agents.ts",
+    "coordinator": "tsx src/scripts/test-comprehensive-agents.ts",
+    "api": "tsx src/api/server.ts",
+    "dashboard": "cd dashboard && npm run dev",
+    "preload": "tsx src/scripts/preload-studies.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "clinical-trials",
+    "blockchain",
+    "ai-agents",
+    "adk-ts"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@iqai/adk": "^0.5.7",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "uuid": "^13.0.0",
+    "xlsx": "^0.18.5"
+  }
+}
